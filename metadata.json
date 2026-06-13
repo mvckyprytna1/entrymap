@@ -1,0 +1,6 @@
+{
+  "name": "EntryMap V2",
+  "description": "Aplikasi analisis saham pribadi untuk pasar saham Indonesia (IDX) berbasis pemindaian screenshot trading menggunakan Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
